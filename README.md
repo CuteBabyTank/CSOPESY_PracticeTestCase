@@ -15,6 +15,6 @@ How to run:
     0,7311,C+G,C:\Program Files\Google\Chrome\Application\chrome.exe,512
     0,9056,C,C:\Users\student\CSOPESY\train_model.exe,1024
 
-3. Press Enter on an empty line.
+4. Press Enter on an empty line.
 
 Voila - it prints the nvidia-smi table from your input.
