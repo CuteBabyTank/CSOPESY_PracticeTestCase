@@ -1,11 +1,10 @@
-# CSOPESY_PracticeTestCase
-
 CSOPESY - nvidia-smi emulator
 Matthew Fraser Sim
 
-Entry file: nvidia-smi.cpp
-main() is at the bottom of nvidia-smi.cpp. Single-file program, so there's
-no separate class file - main() is the entry point.
+Entry class file: nvidia-smi.cpp
+Main function:    int main(), located at the bottom of nvidia-smi.cpp.
+This is a single-file program, so nvidia-smi.cpp is both the entry file and
+where the main() function lives - there is no separate class file.
 
 How to run:
 1. Open and run nvidia-smi.cpp.
