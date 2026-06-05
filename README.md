@@ -1,4 +1,5 @@
 CSOPESY - nvidia-smi emulator
+
 Matthew Fraser Sim
 
 Entry class file: nvidia-smi.cpp
